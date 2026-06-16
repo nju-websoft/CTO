@@ -127,4 +127,11 @@ python run.py \
 ```
 
 dataset_name in `transcoder` or `humanevalx`, src_lang and tgt_lang in `java`, `cpp`, `python`.
->>>>>>> 7ab9af2 (Initial commit)
+
+
+### Citation
+@inproceedings{cto2026,
+  title = {Improving Code Translation with Syntax-Guided and Semantic-aware Preference Optimization},
+  booktitle = {IJCAI},
+  year = {2026}
+}
